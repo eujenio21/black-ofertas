@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Ofertas</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+    background:
+      radial-gradient(ellipse at 50% 45%, #102d54 0%, #080f1d 48%, #03060c 100%);
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(#ffffff08 1px, transparent 1px),
+      linear-gradient(90deg, #ffffff08 1px, transparent 1px);
+    background-size: 40px 40px;
+    mask-image: linear-gradient(to bottom, black, transparent);
+    pointer-events: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.logo span {
+    color: #00aaff;
+}
+
+.tag {
+    display: inline-block;
+    color: #63d6ff;
+    border: 1px solid oklab(86.701% -0.23228 0.17698 / 0.671);
+    background: #087cff18;
+    border-radius: 30px;
+    padding: 8px 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+h1 {
+    font-size: clamp(36px, 8vw, 57px);
+    font-weight: 1000;
+    line-height: 1.04;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+h1 span {
+    color: #00b5ff;
+    text-shadow: 0 0 25px #008cff80;
+}
+
+.description {
+    font-size: 15px;
+    color: #bdcde0;
+    line-height: 1.5;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+/* PRODUTOS */
+
+.products {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    height: 200px;
+    margin: 8px auto;
+}
+
+.products img {
+    width: 33%;
+    max-width: 190px;
+    height: 190px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 15px #008cff40);
+    animation: float 3s ease-in-out infinite;
+}
+
+.products img:nth-child(2) {
+    animation-delay: .5s;
+    transform: scale(1.12);
+}
+
+.products img:nth-child(3) {
+    animation-delay: 1s;
+}
+
+/* BOTÃO */
+
+.cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 410px;
+    margin: 15px auto 0;
+    padding: 19px 15px;
+    background: linear-gradient(100deg, #08ff14, #00ffb393);
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 900;
+    box-shadow: 0 0 25px #00ff157c;
+    animation: heartbeat 1.35s infinite;
+    transition: .3s;
+}
+
+.cta:hover {
+    filter: brightness(1.2);
+}
+
+.heart {
+    font-size: 23px;
+}
+
+.note {
+    color: #8297b3;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    14% { transform: scale(1.055); }
+    28% { transform: scale(1); }
+    42% { transform: scale(1.04); }
+    56% { transform: scale(1); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* CELULAR */
+
+@media(max-width: 480px) {
+    .container {
+        padding: 16px;
+    }
+
+    .logo {
+        margin-bottom: 18px;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    .products {
+        height: 170px;
+        margin: 12px auto;
+    }
+
+    .products img {
+        height: 165px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .cta {
+        font-size: 15px;
+        padding: 19px 10px;
+    }
+}
+
+@media(max-height: 700px) {
+    .logo { margin-bottom: 10px; }
+    .tag { margin-bottom: 10px; }
+    .products { height: 145px; }
+    .products img { height: 140px; }
+    h1 { font-size: 38px; }
+    .cta { margin-top: 8px; padding: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <div class="logo">
+        BLACK <span>OFERTAS.</span>
+    </div>
+
+    <div class="tag">
+        ⚡ ALERTA GAMER
+    </div>
+
+    <h1>
+        SEU SETUP<br>
+        MERECE <span>MAIS!</span>
+    </h1>
+
+    <p class="description">
+        Games, placas de vídeo, consoles e acessórios
+        com ofertas que valem a pena!
+    </p>
+
+    <div class="products">
+
+        <img
+        src="https://i.imgur.com/tXzDvUK.png"
+        alt="Placa de vídeo gamer">
+
+        <img
+        src="https://i.imgur.com/IXQvIY1.png"
+        alt="Setup gamer">
+
+        <img
+        src="https://i.imgur.com/I6zBL0K.png"
+        alt="Controle gamer">
+
+    </div>
+
+    <a class="cta"
+       href="https://chat.whatsapp.com/IVZMy4l3Nec7RFvvqzEo39"
+       target="_blank"
+       rel="noopener">
+
+       <span class="heart">♥</span>
+       QUERO ENTRAR NO GRUPO
+       <span>➜</span>
+
+    </a>
+
+    <p class="note">
+        🔓 Entrada gratuita • Acesse pelo WhatsApp
+    </p>
+
+</main>
+
+</body>
+</html>
